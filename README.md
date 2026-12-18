@@ -33,6 +33,12 @@ class YoussefAmr:
 
 I build practical AI products — from machine-learning models and LLM-powered applications to reliable backend services — and I care about the full journey: data, evaluation, deployment, and systems that hold up beyond a demo.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/🔭_Building-AI_agents_%26_RAG_systems-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🌱_Learning-AI_Engineering_(DataCamp)-06B6D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/⚡_Status-Open_to_work-22C55E?style=for-the-badge" />
+</p>
+
 ---
 
 ## 🧠 Publication
@@ -114,28 +120,39 @@ I build practical AI products — from machine-learning models and LLM-powered a
 
 ---
 
-## 🎓 Education & learning
+## 🎓 Education & credentials
 
-| | Programme | Status |
-|---|---|---|
-| 🎓 | **BSc Computer Engineering** — German University in Cairo · GPA 3.3 / 4 | 2021 – 2026 |
-| 🤖 | **AI / ML Diploma** — Instant | 2026 – present |
-| 🧩 | **AI Engineer Professional Certificate** — DataCamp | 2026 – present |
-| 💻 | Front-End Development Diploma — JavaScript · React · Next.js | ✅ Completed |
-| ⚙️ | Back-End Development Diploma — C# · .NET | In progress |
-| 📈 | Data Science Diploma — Python · ML · scikit-learn | In progress |
-
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yoyo12tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoyo12tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yoyo12tech&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa" alt="GitHub streak" />
-</p>
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<br/>
+<img src="https://img.shields.io/badge/-GUC-7C3AED?style=for-the-badge" alt="GUC" /><br/><br/>
+<b>BSc Computer Engineering</b><br/>
+<sub>German University in Cairo</sub><br/><br/>
+<code>GPA 3.3 / 4</code> · <code>2021 – 2026</code><br/><br/>
+<img src="https://img.shields.io/badge/Completed-22C55E?style=flat-square&logo=checkmarx&logoColor=white" alt="Completed" />
+<br/><br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<img src="https://img.shields.io/badge/-INSTANT-111827?style=for-the-badge" alt="Instant" /><br/><br/>
+<b>AI / ML Diploma</b><br/>
+<sub>Instant</sub><br/><br/>
+<code>2026 – present</code><br/><br/>
+<img src="https://img.shields.io/badge/In%20progress-F59E0B?style=flat-square" alt="In progress" />
+<br/><br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<img src="https://img.shields.io/badge/-DataCamp-03EF62?style=for-the-badge&logoColor=black" alt="DataCamp" /><br/><br/>
+<b>AI Engineer Professional Certificate</b><br/>
+<sub>DataCamp</sub><br/><br/>
+<code>2026 – present</code><br/><br/>
+<img src="https://img.shields.io/badge/In%20progress-F59E0B?style=flat-square" alt="In progress" />
+<br/><br/>
+</td>
+</tr>
+</table>
 
 ---
 
