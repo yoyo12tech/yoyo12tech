@@ -1,110 +1,156 @@
-# Youssef Amr
-Software Engineer · Dubai, UAE
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:a855f7,100:06b6d4&height=200&section=header&text=Youssef%20Amr&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Backend%20%C2%B7%20Published%20Researcher&descSize=16&descAlignY=58" alt="Youssef Amr" />
+</p>
 
-## Publications
-My undergraduate research on Alzheimer’s disease prediction—comparing traditional machine learning models with ensemble approaches on the OASIS-2 dataset—has been published in Nature Scientific Reports.
-[![Nature](https://img.shields.io/badge/Published%20in%20Nature%20Scientific%20Reports-1D9E75?style=flat-square&logo=pubmed&logoColor=white)](https://doi.org/10.1038/s41598-026-37122-9)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=A78BFA&center=true&vCenter=true&width=640&lines=Turning+intelligent+ideas+into+real+systems.;ML+models+%E2%86%92+LLM+apps+%E2%86%92+production+backends;Published+in+Nature+Scientific+Reports+%F0%9F%A7%A0;Ex-Software+Engineer+Intern+%40+talabat" alt="Typing intro" />
+</p>
 
-The work presents a structured ML pipeline for early detection, benchmarking classical models (Logistic Regression, SVM, Decision Trees) against ensemble methods. Results show that ensemble approaches achieve superior accuracy and generalization, reaching up to 95% accuracy, while emphasizing robustness, stability, and reproducibility for real-world clinical applicability.
-
----
-
-## Experience
-
-**Software Engineer Intern** — [![talabat](https://img.shields.io/badge/talabat-FF6D00?style=flat-square&logoColor=white)](https://www.talabat.com) `Jul – Sep 2025 · Dubai`
-- Built LLM-powered review moderation features; reduced manual review effort significantly
-- Implemented automated vendor tier updates via event-driven microservices
-- Delivered production-ready services in **C#**, **Kafka**, and **Python**
-- Contributed to cross-regional RFC discussions; received a letter of recommendation from the Engineering Manager
-
-**Software Engineer Intern** — I-SCORE `Jan – Feb 2025 · Egypt`
-- Built a full-stack task planning app using the **MERN stack**
-- Designed backend with Clean Architecture (Domain / Application / Infrastructure / Presentation layers)
-- Applied Dependency Injection and the Strategy design pattern throughout
+<p align="center">
+  <a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/youssef-amr-2b019b274"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:youssefahmedamrgk@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://doi.org/10.1038/s41598-026-37122-9"><img src="https://img.shields.io/badge/Nature%20Sci.%20Reports-1D9E75?style=for-the-badge&logo=pubmed&logoColor=white" alt="Publication" /></a>
+</p>
 
 ---
 
-## Diplomas
+## 👋 About me
 
-| Diploma | Status | Stack |
+```python
+class YoussefAmr:
+    role      = "AI / ML Engineer"
+    based_in  = "Dubai, UAE"
+    degree    = "BSc Computer Engineering · German University in Cairo (GPA 3.3/4)"
+    focus     = ["Machine Learning", "LLM & RAG apps", "Backend systems"]
+    published = "Nature Scientific Reports — Alzheimer's disease prediction"
+    status    = "Open to full-time roles 🚀"
+
+    def is_a_fit(self, team) -> str:
+        return "YES"  # confidence: 0.98
+```
+
+I build practical AI products — from machine-learning models and LLM-powered applications to reliable backend services — and I care about the full journey: data, evaluation, deployment, and systems that hold up beyond a demo.
+
+---
+
+## 🧠 Publication
+
+> **Alzheimer's Disease Prediction** — *Nature Scientific Reports*
+> A structured ML pipeline on the **OASIS-2** longitudinal dataset for early detection. Classical models (Logistic Regression, SVM, Decision Trees) are benchmarked against ensembles (Gradient Boosting, AdaBoost, XGBoost, Majority Voting) — ensembles reach **up to 95% accuracy** with better stability and generalization.
+>
+> [![Read the paper](https://img.shields.io/badge/Read%20the%20paper-1D9E75?style=flat-square&logo=pubmed&logoColor=white)](https://doi.org/10.1038/s41598-026-37122-9)
+
+---
+
+## 💼 Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🟠 talabat
+**Software Engineer Intern** · `Jul – Sep 2025 · Dubai`
+
+- Built **LLM-powered review moderation**, cutting manual review effort
+- Automated **vendor tier updates** with event-driven microservices
+- Shipped production services in **C#**, **Kafka** and **Python**
+- Contributed to cross-regional **RFCs**
+- 🏅 Letter of recommendation from the Engineering Manager
+
+</td>
+<td width="50%" valign="top">
+
+### 🔵 I-SCORE
+**Software Engineer Intern** · `Jan – Feb 2025 · Cairo`
+
+- Built a full-stack task planner on the **MERN** stack
+- **Clean Architecture** — Domain / Application / Infrastructure / Presentation
+- **Dependency Injection** + **Strategy** pattern throughout
+- Vertical-slice frontend for modular, maintainable code
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
 |---|---|---|
-| Front-End Development | Completed | JavaScript · React · Next.js |
-| Back-End Development | In Progress | C# · .NET |
-| Data Science | In Progress | Python · ML · Scikit-learn |
+| 🧠 **[Alzheimer's Disease Prediction](https://doi.org/10.1038/s41598-026-37122-9)** | Graduation project · ML pipeline on OASIS-2 · **95% accuracy** · published | `Python` `scikit-learn` `XGBoost` `SHAP` |
+| 🛒 **AI Shopping Agent + RAG** | AI agent that **uses tools** and retrieval to answer shopping questions and more | `LLMs` `RAG` `Tool calling` `Python` |
+| 🗣️ **[Bilingual RAG Chatbot — ElDa7ee7 QA](https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3)** | Arabic–English multi-turn RAG over 13 lecture transcripts, with out-of-domain detection & semantic caching | `LangChain` `FAISS` `LLaMA 3.3 70B` `Streamlit` |
+| 🏬 **[Amazon-like E-Commerce](https://github.com/yoyo12tech/14-ENGAZ-Amazon)** | 5 Spring Boot microservices behind an API Gateway · polyglot persistence (6 databases) | `Java` `Spring Boot` `RabbitMQ` `Kubernetes` `Docker` |
+| 💬 **[Connect](https://github.com/yoyo12tech/Connect)** · [live](https://connect-two-tau.vercel.app) | Social SPA — auth, posts, comments, HEIC→JPG uploads with compression, dark mode | `React 19` `Vite` `Tailwind` `React Query` `Zod` |
+| 🏢 **[Bezel](https://github.com/yoyo12tech/Bezel)** · [live](https://yoyo12tech.github.io/Bezel/) | Responsive corporate site, designed & delivered in a two-day challenge | `Bootstrap 5` `HTML/CSS` `JavaScript` |
+| ✈️ **Trip Planning App** | Trips, guide booking & flight reservations with JWT auth and REST APIs | `MongoDB` `Express` `React` `Node.js` |
+| 📊 **Database Index Benchmarks** | Full scans vs B-tree vs hash vs composite/unique indexes, with visual reports | `PostgreSQL` `Python` `Matplotlib` |
 
 ---
 
-## Projects
+## 🛠️ Tech stack
 
-**Alzheimer's Disease Prediction** — Bachelor's Graduation Project
-> Machine learning pipeline on the OASIS-2 dataset · 95% accuracy · Published in [Nature Scientific Reports](https://doi.org/10.1038/s41598-026-37122-9)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cs,cpp,js,ts&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,spring,dotnet,nodejs,express&theme=dark" alt="ML and backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql&theme=dark" alt="Databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,kafka,rabbitmq,git,githubactions&theme=dark" alt="Cloud and DevOps" />
+</p>
 
-Compared Logistic Regression, SVM, Decision Trees against Gradient Boosting, AdaBoost, XGBoost, and Majority Voting ensembles.
-`Python` `scikit-learn` `NumPy` `Pandas` `Matplotlib`
-
----
-
-**Connect** — Social Networking SPA
-Single-page app with auth, posts, comments, image uploads (HEIC → JPG with auto-compression), dark mode, and responsive design.
-`React 19` `Vite` `Tailwind CSS` `React Query` `Axios` `React Hook Form` `Zod` · Deployed on Vercel
-
----
-
-**Trip Planning App** — Full-Stack MERN
-Trip planning, guide booking, and flight reservation with JWT auth, RESTful APIs, and server-side validation.
-`MongoDB` `Express` `React` `Node.js`
-
----
-
-**Database Index Performance Evaluation**
-Benchmarked full table scans, B-tree, and hash indexes across multiple datasets; evaluated composite and unique indexes; produced visual reports with Python and SQL.
-`PostgreSQL` `Python` `Matplotlib`
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white" />
+</p>
 
 ---
 
-## Tech Stack
+## 🎓 Education & learning
 
-**Languages**
+| | Programme | Status |
+|---|---|---|
+| 🎓 | **BSc Computer Engineering** — German University in Cairo · GPA 3.3 / 4 | 2021 – 2026 |
+| 🤖 | **AI / ML Diploma** — Instant | 2026 – present |
+| 🧩 | **AI Engineer Professional Certificate** — DataCamp | 2026 – present |
+| 💻 | Front-End Development Diploma — JavaScript · React · Next.js | ✅ Completed |
+| ⚙️ | Back-End Development Diploma — C# · .NET | In progress |
+| 📈 | Data Science Diploma — Python · ML · scikit-learn | In progress |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+---
 
-**Frontend**
+## 📊 GitHub stats
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yoyo12tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoyo12tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yoyo12tech&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa" alt="GitHub streak" />
+</p>
 
-**Backend**
+---
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+## ⚽ Fun fact
 
-**Databases**
+Before engineering, I was a **goalkeeper** for Wadi Degla's 2003 team and played **international youth football in Sweden**.
+It shaped how I build software today: discipline under pressure, fast decisions, and consistent performance when the stakes are high.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+---
 
-**Cloud & DevOps**
+<p align="center">
+  <b>Have a role or project in mind? Let's talk.</b><br/>
+  <a href="mailto:youssefahmedamrgk@gmail.com">youssefahmedamrgk@gmail.com</a> · <a href="https://www.linkedin.com/in/youssef-amr-2b019b274">LinkedIn</a> · <a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app">Portfolio</a>
+</p>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-**ML / Data Science**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-## Fun Fact
-
-Beyond software engineering, I competed as a goalkeeper for Wadi Degla’s 2003 team and played international youth football in Sweden.
-That experience shaped how I approach engineering today — discipline under pressure, fast decision-making, and consistent performance in high-stakes environments.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:a855f7,100:7c3aed&height=110&section=footer" alt="" />
+</p>
