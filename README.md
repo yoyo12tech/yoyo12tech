@@ -1,142 +1,56 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg">
+    <img src="./assets/banner.svg" width="804" alt="Youssef Amr. AI / ML / Software Engineer in Dubai, open to full-time roles. Building AI products: models, LLM apps and the backend services that run them.">
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
-  <img src="./header-dark.svg" width="100%" alt="Youssef Amr, AI / ML Engineer. LLM applications, ML pipelines and the backends that run them.">
-</picture>
+<p align="center">
+  <a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><img src="./assets/link-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app/Youssef_CV_UAE_new.pdf"><img src="./assets/link-cv.svg" height="38" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/youssef-amr-2b019b274"><img src="./assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:youssefahmedamrgk@gmail.com"><img src="./assets/link-email.svg" height="38" alt="Email"></a>
+</p>
 
-<br/>
+<h3 align="center"><img src="./assets/title-projects.svg" width="560" alt="Projects"></h3>
 
-<a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/youssef-amr-2b019b274"><img src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://doi.org/10.1038/s41598-026-37122-9"><img src="https://img.shields.io/badge/Publication-1F2937?style=for-the-badge" alt="Publication"></a>
-<a href="mailto:youssefahmedamrgk@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge" alt="Email"></a>
+<p align="center">
+  <a href="https://doi.org/10.1038/s41598-026-37122-9"><picture><source media="(max-width: 600px)" srcset="./assets/research-mobile.svg"><img src="./assets/research.svg" width="804" alt="Alzheimer's Disease Prediction. Seven models compared on OASIS-2 longitudinal MRI data, with 95% peak accuracy from ensembles. Published in Scientific Reports. Python, scikit-learn, XGBoost, SHAP."></picture></a>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3"><img src="./assets/project-rag.svg" width="400" alt="Bilingual RAG Assistant. Multi-turn Arabic and English Q&A over 13 lecture transcripts with out-of-domain detection, semantic caching and model fallback. LangChain, FAISS, LLaMA 3.3 70B, Streamlit."></a>
+  <a href="https://github.com/yoyo12tech/14-ENGAZ-Amazon"><img src="./assets/project-ecommerce.svg" width="400" alt="E-Commerce Platform. Five Spring Boot services behind an API gateway with six databases, async messaging and JWT auth. Java, Spring Boot, RabbitMQ, Kubernetes."></a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="./assets/project-agent.svg" width="400" alt="AI Shopping Agent. An LLM agent that decides which tools to call and grounds its answers in retrieved data. Python, LLMs, RAG, tool calling.">
+  <a href="https://connect-two-tau.vercel.app"><img src="./assets/project-connect.png" width="400" alt="Connect. A social web app with posts, comments and profiles, and in-browser photo conversion and compression. React 19, React Query, Zod, Vite."></a>
+</p>
 
-I build machine learning systems and the services that put them in production. At **talabat** I shipped LLM-based review moderation, and my research on Alzheimer's prediction is published in **Scientific Reports**, a Nature Portfolio journal.
+<p align="center">
+  <b>More:</b> <a href="https://github.com/yoyo12tech/Connect">Connect source code</a> · <a href="https://github.com/yoyo12tech/Bezel">Bezel</a>, a Bootstrap 5 company site built in two days (<a href="https://yoyo12tech.github.io/Bezel/">demo</a>)
+</p>
 
-I'm based in Dubai and **open to full-time AI/ML and backend roles**.
+<h3 align="center"><img src="./assets/title-experience.svg" width="560" alt="Experience"></h3>
 
-## Featured work
+<p align="center">
+  <img src="./assets/experience-talabat.svg" width="400" alt="talabat, Software Engineer Intern, July to September 2025, Dubai. Shipped LLM-based review moderation to production, replaced manual vendor-tier updates with event-driven microservices, contributed to cross-regional RFCs, recommended by the Engineering Manager. C#, Kafka, Python.">
+  <img src="./assets/experience-iscore.svg" width="400" alt="I-SCORE, Software Engineer Intern, January to February 2025, Cairo. Built a full-stack MERN task-planning app with layered Clean Architecture, dependency injection and a vertical-slice frontend.">
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<h3 align="center"><img src="./assets/title-stack.svg" width="560" alt="Stack"></h3>
 
-### [Alzheimer's Disease Prediction](https://doi.org/10.1038/s41598-026-37122-9)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+    <img src="./assets/stack.svg" width="804" alt="Languages: Python, Java, C#, TypeScript, C++. AI / ML: PyTorch, scikit-learn, XGBoost, LangChain, Hugging Face, FAISS. Backend: FastAPI, Spring Boot, .NET, Node.js. Frontend: React, Next.js, Tailwind CSS, Vite. Data: PostgreSQL, MongoDB, Redis, Elasticsearch, Neo4j, Cassandra. Infrastructure: Docker, Kubernetes, Kafka, RabbitMQ, AWS, GitHub Actions.">
+  </picture>
+</p>
 
-**95% accuracy · Published research**
+<h3 align="center"><img src="./assets/title-education.svg" width="560" alt="Education"></h3>
 
-Benchmarked classical and ensemble models on OASIS-2 longitudinal MRI data. The ensembles were more stable than single-model baselines.
-
-`Python` `scikit-learn` `XGBoost` `SHAP`
-
-</td>
-<td width="50%" valign="top">
-
-### [Bilingual RAG Assistant](https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3)
-
-**Arabic + English · 13 lecture transcripts**
-
-Multi-turn QA with out-of-domain detection, semantic caching and model fallback. Evaluated with ROUGE-L, BERTScore and faithfulness.
-
-`LangChain` `FAISS` `LLaMA 3.3 70B` `Streamlit`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [E-Commerce Platform](https://github.com/yoyo12tech/14-ENGAZ-Amazon)
-
-**5 microservices · 6 datastores**
-
-Spring Boot services behind an API gateway, with each datastore chosen for its access pattern. Async messaging, JWT auth, Kubernetes-ready.
-
-`Java` `Spring Boot` `RabbitMQ` `Redis` `Kubernetes`
-
-</td>
-<td width="50%" valign="top">
-
-### AI Shopping Agent
-
-**Tool calling · Retrieval**
-
-An LLM agent that decides which tools to call for shopping and general queries, and grounds its answers in retrieved data.
-
-`Python` `LLMs` `RAG` `Tool calling`
-
-</td>
-</tr>
-</table>
-
-**Also built**
-
-- **[Connect](https://github.com/yoyo12tech/Connect)** ([live demo](https://connect-two-tau.vercel.app)): a React 19 social app that converts HEIC photos to JPG and compresses them in the browser before upload.
-- **Database Index Benchmarks**: full scans measured against B-tree, hash, composite and unique indexes in PostgreSQL.
-
-## Experience
-
-### talabat · Software Engineer Intern
-<sub>Dubai · Jul – Sep 2025 · C#, Kafka, Python</sub>
-
-- Shipped LLM-based review moderation to production, reducing manual review effort
-- Replaced manual vendor-tier updates with event-driven microservices
-- Contributed to cross-regional RFCs
-- Received a letter of recommendation from the Engineering Manager
-
-### I-SCORE · Software Engineer Intern
-<sub>Cairo · Jan – Feb 2025 · MongoDB, Express, React, Node.js</sub>
-
-- Built a full-stack task-planning app using layered Clean Architecture
-- Used dependency injection and the Strategy pattern for swappable behaviour
-- Structured the frontend in vertical slices, so features can be built and tested independently
-
-## Stack
-
-**Languages**<br/>
-![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=5EEAD4)
-![Java](https://img.shields.io/badge/Java-1F2937?style=flat-square&logo=openjdk&logoColor=5EEAD4)
-![C#](https://img.shields.io/badge/C%23-1F2937?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=5EEAD4)
-![C++](https://img.shields.io/badge/C%2B%2B-1F2937?style=flat-square&logo=cplusplus&logoColor=5EEAD4)
-
-**ML / AI**<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-1F2937?style=flat-square&logo=pytorch&logoColor=5EEAD4)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=5EEAD4)
-![XGBoost](https://img.shields.io/badge/XGBoost-1F2937?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1F2937?style=flat-square&logo=langchain&logoColor=5EEAD4)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1F2937?style=flat-square&logo=huggingface&logoColor=5EEAD4)
-![FAISS](https://img.shields.io/badge/FAISS-1F2937?style=flat-square)
-
-**Backend**<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=5EEAD4)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1F2937?style=flat-square&logo=springboot&logoColor=5EEAD4)
-![.NET](https://img.shields.io/badge/.NET-1F2937?style=flat-square&logo=dotnet&logoColor=5EEAD4)
-![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=5EEAD4)
-
-**Data**<br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=5EEAD4)
-![MongoDB](https://img.shields.io/badge/MongoDB-1F2937?style=flat-square&logo=mongodb&logoColor=5EEAD4)
-![Redis](https://img.shields.io/badge/Redis-1F2937?style=flat-square&logo=redis&logoColor=5EEAD4)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-1F2937?style=flat-square&logo=elasticsearch&logoColor=5EEAD4)
-![Neo4j](https://img.shields.io/badge/Neo4j-1F2937?style=flat-square&logo=neo4j&logoColor=5EEAD4)
-![Cassandra](https://img.shields.io/badge/Cassandra-1F2937?style=flat-square&logo=apachecassandra&logoColor=5EEAD4)
-
-**Infrastructure**<br/>
-![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=5EEAD4)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2937?style=flat-square&logo=kubernetes&logoColor=5EEAD4)
-![Kafka](https://img.shields.io/badge/Kafka-1F2937?style=flat-square&logo=apachekafka&logoColor=5EEAD4)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1F2937?style=flat-square&logo=rabbitmq&logoColor=5EEAD4)
-![AWS](https://img.shields.io/badge/AWS-1F2937?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1F2937?style=flat-square&logo=githubactions&logoColor=5EEAD4)
-
-## Education
-
-- **BSc Computer Engineering**, German University in Cairo · 2021 – 2026 · GPA 3.3 / 4
-- **AI / ML Diploma**, Instant · in progress
-- **AI Engineer Professional Certificate**, DataCamp · in progress
+<p align="center">
+  <img src="./assets/education-guc.svg" width="400" alt="BSc Computer Engineering, German University in Cairo, 2021 to 2026, GPA 3.3 out of 4.">
+  <img src="./assets/education-certs.svg" width="400" alt="In progress: AI / ML Diploma from Instant, and AI Engineer Professional Certificate from DataCamp.">
+</p>
