@@ -1,60 +1,62 @@
-<p align="center">
+<div align="center">
+
+# Youssef Amr
+
+**AI / ML / Software Engineer**
+
+I build AI products end to end: models, LLM applications and the backend services that run them.
+
+<a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app/Youssef_CV_UAE_new.pdf"><img src="https://img.shields.io/badge/CV-27272A?style=for-the-badge" alt="CV"></a>
+<a href="https://www.linkedin.com/in/youssef-amr-2b019b274"><img src="https://img.shields.io/badge/LinkedIn-27272A?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:youssefahmedamrgk@gmail.com"><img src="https://img.shields.io/badge/Email-27272A?style=for-the-badge" alt="Email"></a>
+
+<sub>Dubai, UAE · Open to full-time roles</sub>
+
+</div>
+
+<br>
+
+> **Published research:** my work on predicting Alzheimer's disease from MRI data reached **95% accuracy** and appears in [Scientific Reports](https://doi.org/10.1038/s41598-026-37122-9), a Nature Portfolio journal.
+
+## Projects
+
+| Project | What it does |
+| :-- | :-- |
+| **[Alzheimer's Prediction](https://doi.org/10.1038/s41598-026-37122-9)** | Compares seven classical and ensemble models on the OASIS-2 MRI dataset, with explainability.<br><sub>Python · scikit-learn · XGBoost · SHAP</sub> |
+| **[Bilingual RAG Assistant](https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3)** | Answers questions in Arabic and English from 13 lecture transcripts, and detects off-topic ones.<br><sub>LangChain · FAISS · LLaMA 3.3 70B · Streamlit</sub> |
+| **AI Shopping Agent** | Decides which tools to call for each query, then grounds its answer in retrieved data.<br><sub>Python · LLMs · RAG · Tool calling</sub> |
+| **[E-Commerce Platform](https://github.com/yoyo12tech/14-ENGAZ-Amazon)** | Five microservices behind an API gateway, with six databases and async messaging.<br><sub>Java · Spring Boot · RabbitMQ · Kubernetes</sub> |
+| **[Connect](https://github.com/yoyo12tech/Connect)** · [Live](https://connect-two-tau.vercel.app) | Social web app that converts and compresses photos in the browser before upload.<br><sub>React 19 · React Query · Zod · Vite</sub> |
+
+## Experience
+
+**talabat** · Software Engineer Intern<br>
+<sub>Dubai · Jul – Sep 2025 · C#, Kafka, Python</sub>
+
+- Shipped LLM-based review moderation to production, reducing manual review
+- Replaced manual vendor-tier updates with event-driven microservices
+- Contributed to cross-regional RFCs and earned a recommendation from the Engineering Manager
+
+**I-SCORE** · Software Engineer Intern<br>
+<sub>Cairo · Jan – Feb 2025 · MongoDB, Express, React, Node.js</sub>
+
+- Built a full-stack task-planning app with layered Clean Architecture
+- Used dependency injection and vertical slices to keep features independent and testable
+
+## Stack
+
+<p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./banner-mobile-light.svg">
-    <source media="(max-width: 600px)" srcset="./banner-mobile.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-    <img src="./banner.svg" width="99%" alt="Youssef Amr. AI / ML / Software Engineer in Dubai, open to full-time roles. Building AI products: models, LLM apps and the backend services that run them.">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,cs,ts,cpp,pytorch,sklearn,fastapi,spring,dotnet,nodejs,react,postgres,mongodb,redis,elasticsearch,cassandra,docker,kubernetes,kafka,rabbitmq,aws,githubactions,git&perline=12&theme=light">
+    <img src="https://skillicons.dev/icons?i=py,java,cs,ts,cpp,pytorch,sklearn,fastapi,spring,dotnet,nodejs,react,postgres,mongodb,redis,elasticsearch,cassandra,docker,kubernetes,kafka,rabbitmq,aws,githubactions,git&perline=12&theme=dark" alt="Python, Java, C#, TypeScript, C++, PyTorch, scikit-learn, FastAPI, Spring Boot, .NET, Node.js, React, PostgreSQL, MongoDB, Redis, Elasticsearch, Cassandra, Docker, Kubernetes, Kafka, RabbitMQ, AWS, GitHub Actions, Git">
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./link-portfolio-light.svg"><img src="./link-portfolio.svg" height="38" alt="Portfolio"></picture></a>
-  <a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app/Youssef_CV_UAE_new.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="./link-cv-light.svg"><img src="./link-cv.svg" height="38" alt="CV"></picture></a>
-  <a href="https://www.linkedin.com/in/youssef-amr-2b019b274"><picture><source media="(prefers-color-scheme: light)" srcset="./link-linkedin-light.svg"><img src="./link-linkedin.svg" height="38" alt="LinkedIn"></picture></a>
-  <a href="mailto:youssefahmedamrgk@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./link-email-light.svg"><img src="./link-email.svg" height="38" alt="Email"></picture></a>
-</p>
+**Also:** LangChain, Hugging Face, FAISS, XGBoost, Neo4j
 
-<h3 align="center"><img src="./title-projects.svg" width="70%" alt="Projects"></h3>
+## Education
 
-<p align="center">
-  <a href="https://doi.org/10.1038/s41598-026-37122-9"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./research-mobile-light.svg"><source media="(max-width: 600px)" srcset="./research-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="./research-light.svg"><img src="./research.svg" width="99%" alt="Alzheimer's Disease Prediction. Seven models compared on OASIS-2 longitudinal MRI data, with 95% peak accuracy from ensembles. Published in Scientific Reports. Python, scikit-learn, XGBoost, SHAP."></picture></a>
-</p>
+**BSc Computer Engineering**, German University in Cairo · 2021 – 2026 · GPA 3.3 / 4
 
-<p align="center">
-  <a href="https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3"><picture><source media="(prefers-color-scheme: light)" srcset="./project-rag-light.svg"><img src="./project-rag.svg" width="49%" alt="Bilingual RAG Assistant. Multi-turn Arabic and English Q&A over 13 lecture transcripts with out-of-domain detection, semantic caching and model fallback. LangChain, FAISS, LLaMA 3.3 70B, Streamlit."></picture></a>
-  <a href="https://github.com/yoyo12tech/14-ENGAZ-Amazon"><picture><source media="(prefers-color-scheme: light)" srcset="./project-ecommerce-light.svg"><img src="./project-ecommerce.svg" width="49%" alt="E-Commerce Platform. Five Spring Boot services behind an API gateway with six databases, async messaging and JWT auth. Java, Spring Boot, RabbitMQ, Kubernetes."></picture></a>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./project-agent-light.svg"><img src="./project-agent.svg" width="49%" alt="AI Shopping Agent. An LLM agent that decides which tools to call and grounds its answers in retrieved data. Python, LLMs, RAG, tool calling."></picture>
-  <a href="https://connect-two-tau.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./project-connect-light.png"><img src="./project-connect.png" width="49%" alt="Connect. A social web app with posts, comments and profiles, and in-browser photo conversion and compression. React 19, React Query, Zod, Vite."></picture></a>
-</p>
-
-<p align="center">
-  <b>More:</b> <a href="https://github.com/yoyo12tech/Connect">Connect source code</a> · <a href="https://github.com/yoyo12tech/Bezel">Bezel</a>, a Bootstrap 5 company site built in two days (<a href="https://yoyo12tech.github.io/Bezel/">demo</a>)
-</p>
-
-<h3 align="center"><img src="./title-experience.svg" width="70%" alt="Experience"></h3>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./experience-talabat-light.svg"><img src="./experience-talabat.svg" width="49%" alt="talabat, Software Engineer Intern, July to September 2025, Dubai. Shipped LLM-based review moderation to production, replaced manual vendor-tier updates with event-driven microservices, contributed to cross-regional RFCs, recommended by the Engineering Manager. C#, Kafka, Python."></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./experience-iscore-light.svg"><img src="./experience-iscore.svg" width="49%" alt="I-SCORE, Software Engineer Intern, January to February 2025, Cairo. Built a full-stack MERN task-planning app with layered Clean Architecture, dependency injection and a vertical-slice frontend."></picture>
-</p>
-
-<h3 align="center"><img src="./title-stack.svg" width="70%" alt="Stack"></h3>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./stack-mobile-light.svg">
-    <source media="(max-width: 600px)" srcset="./stack-mobile.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./stack-light.svg">
-    <img src="./stack.svg" width="99%" alt="Languages: Python, Java, C#, TypeScript, C++. AI / ML: PyTorch, scikit-learn, XGBoost, LangChain, Hugging Face, FAISS. Backend: FastAPI, Spring Boot, .NET, Node.js. Frontend: React, Next.js, Tailwind CSS, Vite. Data: PostgreSQL, MongoDB, Redis, Elasticsearch, Neo4j, Cassandra. Infrastructure: Docker, Kubernetes, Kafka, RabbitMQ, AWS, GitHub Actions.">
-  </picture>
-</p>
-
-<h3 align="center"><img src="./title-education.svg" width="70%" alt="Education"></h3>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./education-guc-light.svg"><img src="./education-guc.svg" width="49%" alt="BSc Computer Engineering, German University in Cairo, 2021 to 2026, GPA 3.3 out of 4."></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./education-certs-light.svg"><img src="./education-certs.svg" width="49%" alt="In progress: AI / ML Diploma from Instant, and AI Engineer Professional Certificate from DataCamp."></picture>
-</p>
+**In progress:** AI / ML Diploma (Instant) and AI Engineer Professional Certificate (DataCamp)
