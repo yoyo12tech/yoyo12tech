@@ -2,10 +2,10 @@
 
 <a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><img src="assets/hero.svg" width="640" alt="Youssef Amr, SWE / ML / AI Engineer in Dubai. Ideas into intelligent systems."></a>
 
-<a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><img src="assets/btn-portfolio.svg" width="155" alt="Portfolio"></a>
-<a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app/Youssef_CV_UAE_new.pdf"><img src="assets/btn-cv.svg" width="155" alt="CV"></a>
-<a href="https://www.linkedin.com/in/youssef-amr-2b019b274"><img src="assets/btn-linkedin.svg" width="155" alt="LinkedIn"></a>
-<a href="mailto:youssefahmedamrgk@gmail.com"><img src="assets/btn-email.svg" width="155" alt="Email"></a>
+<a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app"><img src="assets/btn3-portfolio.svg" width="56" alt="Portfolio"></a>
+<a href="https://portfolio-eta-ten-ukpevlxkvf.vercel.app/Youssef_CV_UAE_new.pdf"><img src="assets/btn3-cv.svg" width="56" alt="CV"></a>
+<a href="https://www.linkedin.com/in/youssef-amr-2b019b274"><img src="assets/btn3-linkedin.svg" width="56" alt="LinkedIn"></a>
+<a href="mailto:youssefahmedamrgk@gmail.com"><img src="assets/btn3-email.svg" width="56" alt="Email"></a>
 
 <img src="assets/experience.svg" width="640" alt="Internships: Software Engineer Intern at talabat, Dubai, Jul to Sep 2025, and at I-SCORE, Cairo, Jan to Feb 2025.">
 
