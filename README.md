@@ -15,7 +15,7 @@
 
 <a href="https://github.com/yoyo12tech/14-ENGAZ-Amazon"><img src="assets/shop.svg" width="640" alt="Amazon-style backend built by a team of 15: five Spring Boot services behind an API gateway, RabbitMQ and six database technologies. I worked on the Product service."></a>
 
-<a href="https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3"><img src="assets/rag.svg" width="640" alt="Chatbot answering Arabic and English questions about 13 episodes of ElDa7ee7, with follow-ups, off-topic detection, caching and a backup model."></a>
+<a href="https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3"><img src="assets/rag.svg" width="640" alt="RAG chatbot answering Arabic and English questions about 13 episodes of ElDa7ee7, with follow-ups, out-of-domain detection, semantic caching and a backup model."></a>
 
 <a href="https://connect-two-tau.vercel.app"><img src="assets/connect.svg" width="640" alt="Connect, a social network with accounts, an infinite feed, posts, comments, photo uploads, profiles and dark mode. Built with React 19."></a>
 
@@ -36,11 +36,11 @@
 **Youssef Amr**, SWE / ML / AI Engineer, Dubai, UAE. Open to full-time roles.
 
 - **Experience:** Software Engineer Intern at talabat (Jul – Sep 2025) and I-SCORE (Jan – Feb 2025)
-- **Research:** [Alzheimer's prediction from MRI data](https://doi.org/10.1038/s41598-026-37122-9), up to 95% accuracy, published in Scientific Reports
-- **AMAN AI:** working prototype of an English and Arabic shopping agent, built with Python, GPT-5 mini, tool calling, RAG, web scraping (Requests, BeautifulSoup) and Streamlit. Covers 60 products and 84 seller offers, with 137 unit tests
-- **[E-commerce backend](https://github.com/yoyo12tech/14-ENGAZ-Amazon):** five Spring Boot services behind a gateway, built by a team of 15. I worked on the Product service
-- **[ElDa7ee7 assistant](https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3):** Arabic and English RAG chatbot over 13 YouTube episodes. LangChain, FAISS, LLaMA 3.3 70B
-- **Connect:** social network with accounts, an infinite feed, posts, comments, photo uploads and dark mode. React 19 ([code](https://github.com/yoyo12tech/Connect), [live](https://connect-two-tau.vercel.app))
+- **Research:** [Alzheimer's prediction from MRI data](https://doi.org/10.1038/s41598-026-37122-9), published in Scientific Reports. End-to-end ML pipeline on OASIS-2, classical vs ensemble models, tuned majority voting, up to 95% accuracy
+- **AMAN AI:** English and Arabic shopping agent (prototype). Agentic tool calling with GPT-5 mini, RAG with MiniLM embeddings, web scraping (Requests, BeautifulSoup), fuzzy matching, 137 unit tests, Streamlit
+- **[E-commerce backend](https://github.com/yoyo12tech/14-ENGAZ-Amazon):** five Spring Boot microservices behind an API gateway, polyglot persistence, RabbitMQ, OpenFeign, JWT, Docker, Kubernetes. Team of 15, I worked on the Product service
+- **[ElDa7ee7 RAG chatbot](https://github.com/yoyo12tech/NLP_PROJ/tree/Milestone-3):** multi-turn Arabic and English RAG with LangChain, FAISS and LLaMA 3.3 70B. Semantic caching, out-of-domain detection, fallback model
+- **Connect:** social network in React 19 with React Query, Tailwind CSS and Zod. Protected routes, infinite scroll, client-side image resizing, dark mode ([code](https://github.com/yoyo12tech/Connect), [live](https://connect-two-tau.vercel.app))
 - **Education:** BSc Computer Engineering, German University in Cairo, 2021 – 2026, GPA 3.3 / 4.0
 - **Languages:** Arabic (native), English (IELTS 8.0), German (B1)
 - **Links:** [Portfolio](https://portfolio-eta-ten-ukpevlxkvf.vercel.app) · [CV](https://portfolio-eta-ten-ukpevlxkvf.vercel.app/Youssef_CV_UAE_new.pdf) · [LinkedIn](https://www.linkedin.com/in/youssef-amr-2b019b274) · [Email](mailto:youssefahmedamrgk@gmail.com)
