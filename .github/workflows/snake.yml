@@ -25,6 +25,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd dist
+          sed -i "s#</style>#.c{animation:none!important}.u{display:none}</style>#" snake.svg
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
